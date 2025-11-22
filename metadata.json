@@ -1,0 +1,5 @@
+{
+  "name": "SEO Design Cloner",
+  "description": "Upload a reference design and an Excel file of keywords/locations to generate bulk SEO-optimized HTML landing pages matching the design style.",
+  "requestFramePermissions": []
+}
